@@ -15,7 +15,7 @@ const fontMono = Geist_Mono({
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Mathew De Mesa | Full Stack Developer",
+  title: "Mathew De Mesa",
   description:
     "Welcome to the portfolio of Mathew A. De Mesa, an aspiring Full Stack Developer and third-year college student showcasing skills, projects, and development experience.",
   keywords: [

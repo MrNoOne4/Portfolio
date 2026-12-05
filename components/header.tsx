@@ -151,7 +151,7 @@ export default function Navbar() {
       />
 
       <nav
-        className={`metallic-navbar mx-auto flex max-w-7xl items-center justify-between rounded-2xl px-5 transition-all duration-300 ease-in-out ${
+        className={`metallic-navbar mx-auto  flex max-w-7xl items-center justify-between rounded-2xl px-5 transition-all duration-300 ease-in-out ${
           isScrolled
             ? "border border-border py-4"
             : "border border-transparent py-3"
@@ -208,17 +208,17 @@ export default function Navbar() {
                     <Moon className="h-4 w-4" />
                   )}
                 </TooltipTrigger>
-                <TooltipContent>
+                <TooltipContent side={"bottom"}>
                   <p>Press &quot;d&quot; to toggle {theme} mode</p>{" "}
                 </TooltipContent>
               </Tooltip>
-              <AlertDialogTrigger asChild>
+              {/* <AlertDialogTrigger asChild>
                 <Button className="h-10 rounded-lg border border-border bg-primary px-6 font-medium tracking-wide text-primary-foreground shadow-sm transition-all duration-200 hover:opacity-90">
                   <Eye className="mr-2 h-4 w-4 opacity-60" />
                   View CV
                   <span className="ml-3 h-1.5 w-1.5 rounded-full bg-emerald-400 shadow-[0_0_6px_rgba(52,211,153,0.7)]" />
                 </Button>
-              </AlertDialogTrigger>
+              </AlertDialogTrigger> */}
             </article>
 
             <AlertDialogContent className="flex h-[95vh] w-screen max-w-6xl flex-col gap-0 overflow-hidden border border-border bg-background p-0 text-foreground sm:rounded-2xl">
@@ -233,7 +233,7 @@ export default function Navbar() {
                   </AlertDialogDescription>
                 </div>
 
-                <div className="flex items-center gap-2">
+                {/* <div className="flex items-center gap-2">
                   <Button
                     asChild
                     size="sm"
@@ -249,7 +249,7 @@ export default function Navbar() {
                     <X />
                     Close
                   </AlertDialogCancel>
-                </div>
+                </div> */}
               </div>
 
               <div className="min-h-0 flex-1 bg-muted">
@@ -313,9 +313,9 @@ export default function Navbar() {
                   <span className="text-[10px] text-muted-foreground">
                     Philippines Standard Time
                   </span>
-                  <span className="text-[10px] font-medium text-emerald-500">
+                  {/* <span className="text-[10px] font-medium text-emerald-500">
                     UTC +8
-                  </span>
+                  </span> */}
                 </div>
               </div>
 
@@ -359,7 +359,7 @@ export default function Navbar() {
             </div>
 
             {/* DOWNLOAD CV */}
-            <div className="mt-8 px-4">
+            {/* <div className="mt-8 px-4">
               <Button
                 asChild
                 className="metallic-button w-full rounded-xl px-4"
@@ -369,18 +369,18 @@ export default function Navbar() {
                   Download CV
                 </a>
               </Button>
-            </div>
+            </div> */}
 
             {/* FOOTER */}
-            <div className="absolute right-6 bottom-8 left-6 flex items-center justify-between border-t border-border pt-4">
-              <span className="text-[10px] tracking-widest text-muted-foreground flex gap-1 items-center">
-                <Copyright size={15}/> {now.getFullYear()} MATHEW
+            {/* <div className="absolute right-6 bottom-8 left-6 flex items-center justify-between border-t border-border pt-4">
+              <span className="flex items-center gap-1 text-[10px] tracking-widest text-muted-foreground">
+                <Copyright size={15} /> {now.getFullYear()} MATHEW
               </span>
 
               <span className="text-[10px] tracking-widest text-muted-foreground">
                 BUILT WITH PASSION.
               </span>
-            </div>
+            </div> */}
           </SheetContent>
         </Sheet>
       </nav>

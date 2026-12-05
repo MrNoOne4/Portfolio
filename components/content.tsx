@@ -267,7 +267,7 @@ const Content = () => {
 
                     <div className="absolute inset-0 bg-black/10 transition-colors duration-300 group-hover:bg-black/0" />
 
-                    <div className="absolute top-4 left-4 flex  gap-2">
+                    <div className="absolute top-4 left-4 flex gap-2">
                       <Badge variant="secondary">Web Development</Badge>
 
                       {!p.alreadyDone && (
