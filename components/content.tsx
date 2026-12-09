@@ -448,7 +448,7 @@ const Content = () => {
           <div className="flex flex-col gap-8 sm:flex-row sm:items-center sm:justify-between">
             <div className="space-y-2">
               <a href="#about" className="text-xl font-bold tracking-tight">
-                Mathew Demesa
+                Mathew De Mesa
                 <span className="text-primary">.</span>
               </a>
 
@@ -490,7 +490,7 @@ const Content = () => {
           {/* Bottom Section */}
           <div className="flex flex-col-reverse gap-5 text-center sm:flex-row sm:items-center sm:justify-between">
             <p className="flex gap-1 text-center text-xs text-muted-foreground">
-              <Copyright size={15} /> {new Date().getFullYear()} Mathew Demesa.
+              <Copyright size={15} /> {new Date().getFullYear()} Mathew De Mesa.
               All rights reserved.
             </p>
 

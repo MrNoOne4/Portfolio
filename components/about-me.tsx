@@ -64,7 +64,7 @@ export default function AboutMeSection() {
                   <MapPin className="h-5 w-5 text-muted-foreground" />
                   <div>
                     <p className="text-sm text-muted-foreground">University</p>
-                    <p className="font-medium">Pamantasan ng Cabuyao</p>
+                    <p className="font-medium">Pamantasan ng Cabuyao (PNC)</p>
                   </div>
                 </div>
 
